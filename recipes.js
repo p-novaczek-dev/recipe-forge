@@ -911,5 +911,65 @@ const recipes = [
     "Butter, Vanilleextrakt und Salz unterrühren, bis die Sauce glatt ist.",
     "Leicht abkühlen lassen, dann in ein Glas umfüllen. Die Sauce wird beim Abkühlen dicker."
   ]
+},{
+  "name": "Linzer Augen",
+  "description": "Klassische österreichische Linzer Augen aus Mandelmürbeteig mit säuerlicher Johannisbeermarmelade – zart und aromatisch nach 1–2 Tagen.",
+  "parts": [
+    {
+      "name": "Teig",
+      "ingredients": [
+        "250 g Weizenmehl",
+        "100 g fein gemahlene blanchierte Mandeln",
+        "200 g kalte ungesalzene Butter, in Würfel",
+        "80 g Puderzucker",
+        "2 große Eigelb",
+        "5 g Vanilleextrakt",
+        "0.5 Zitrone, fein abgeriebene Schale",
+        "0.25 TL feines Meersalz"
+      ]
+    },
+    {
+      "name": "Füllung und Bestäuben",
+      "ingredients": [
+        "150 g säuerliche Johannisbeermarmelade (rot)",
+        "2 EL Puderzucker zum Bestäuben"
+      ]
+    }
+  ],
+  "steps": [
+    "Mehl, gemahlene Mandeln, Puderzucker, Salz und Zitronenschale in einer großen Schüssel vermengen.",
+    "Kalte Butter rasch einreiben, bis die Mischung groben Krümeln ähnelt.",
+    "Eigelb und Vanilleextrakt hinzufügen und kurz zu einem glatten Teig verkneten.",
+    "Zu einer flachen Scheibe formen, einwickeln und 1 Stunde im Kühlschrank kühlen.",
+    "Ofen auf 175 °C (350 °F) vorheizen und zwei Backbleche mit Backpapier auslegen.",
+    "Teig auf leicht bemehlter Fläche 3 mm dick ausrollen und Kreise (ca. 5 cm) ausstechen. Bei der Hälfte der Kreise 1 bis 3 kleine Löcher in die Mitte schneiden.",
+    "9 bis 11 Minuten backen, bis die Kekse fest und nur leicht golden an den Rändern sind. Vollständig auskühlen lassen.",
+    "Johannisbeermarmelade kurz in einem kleinen Topf erwärmen, bis sie glatt und streichfähig ist.",
+    "Die Deckel mit Löchern mit Puderzucker bestäuben. Eine dünne Schicht Marmelade auf die festen Böden streichen und jeweils mit einem bestäubten Deckel zusammensetzen.",
+    "In einer luftdichten Dose aufbewahren; die Kekse werden nach 1 bis 2 Tagen weicher und entfalten ihre beste Konsistenz."
+  ]
+},{
+  "name": "Vanille Soft Serve",
+  "description": "Luftiges Vanille Soft Serve aus Milch und Sahne mit Xanthan – cremig, swirlfähig und sofort aus der Maschine serviert.",
+  "parts": [
+    {
+      "name": "Basis",
+      "ingredients": [
+        "450 g Vollmilch",
+        "150 g Sahne",
+        "60 g Zucker",
+        "8 g Vanilleextrakt",
+        "0.5 TL Xanthan",
+        "0.25 TL feines Meersalz"
+      ]
+    }
+  ],
+  "steps": [
+    "Zucker, Xanthan und Salz in einer Schüssel gründlich verrühren, damit sich das Xanthan gleichmäßig verteilt.",
+    "Milch, Sahne und Vanilleextrakt in einen Mixer geben, dann die trockene Mischung während des Mixens bei mittlerer Stufe 30 bis 45 Sekunden zugeben, bis alles vollständig glatt ist.",
+    "Abdecken und die Basis mindestens 4 Stunden oder über Nacht im Kühlschrank kühlen.",
+    "Kurz umrühren, dann in einer Eis- oder Soft-Serve-Maschine nach Herstellerangaben churnen, bis die Masse dick, luftig und swirlfähig ist.",
+    "Sofort direkt aus der Maschine servieren für Soft-Serve-Konsistenz."
+  ]
 }
 ];
