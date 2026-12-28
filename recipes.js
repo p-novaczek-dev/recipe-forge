@@ -889,5 +889,27 @@ const recipes = [
     "Vom Herd nehmen und durch ein feines Sieb abseihen.",
     "Auf Raumtemperatur abkühlen lassen. In einem luftdichten Behälter im Kühlschrank bis zu 2 Wochen aufbewahren."
   ]
+},{
+  "name": "Karamellsauce",
+  "description": "Samtige Karamellsauce aus Zucker, Sahne und Butter mit Vanille und Meersalz.",
+  "parts": [
+    {
+      "name": "Zutaten",
+      "ingredients": [
+        "200 g Zucker",
+        "60 ml Wasser",
+        "120 ml Sahne (Zimmertemperatur)",
+        "45 g Butter",
+        "1 TL Vanilleextrakt",
+        "0.5 TL Meersalz (oder nach Geschmack)"
+      ]
+    }
+  ],
+  "steps": [
+    "Zucker und Wasser in einem mittleren Topf bei mittlerer Hitze verrühren, bis sich der Zucker auflöst. Dann nicht mehr rühren und köcheln lassen, bis die Masse eine tiefe Bernsteinfarbe annimmt (ca. 8–10 Min.). Gelegentlich den Topf schwenken.",
+    "Vom Herd nehmen und die Sahne vorsichtig einquirlen (es schäumt stark auf).",
+    "Butter, Vanilleextrakt und Salz unterrühren, bis die Sauce glatt ist.",
+    "Leicht abkühlen lassen, dann in ein Glas umfüllen. Die Sauce wird beim Abkühlen dicker."
+  ]
 }
 ];
